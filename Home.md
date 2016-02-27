@@ -4,4 +4,4 @@ Briefly, the algorithm starts at a random data point, calculates the distance to
 
 For more details see our paper: [structural_alphabet](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-97)
 
-Release v1.1.5 : DOI [http://dx.doi.org/10.5281/zenodo.46666]
+Release v1.1.5 : [http://dx.doi.org/10.5281/zenodo.46666]](DOI)
